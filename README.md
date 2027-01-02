@@ -1,171 +1,87 @@
-
-# Haritha Kongi — GitHub Profile
+# Haritha Kongi
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1D4ED8,100:38BDF8&height=200&section=header&text=Haritha%20Kongi&fontSize=58&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20AI%20Enthusiast%20%7C%20CSE%20Student&descSize=17&descAlignY=62&fontColor=ffffff" width="100%" alt="Haritha Kongi" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1D4ED8,100:38BDF8&height=190&section=header&text=Haritha%20Kongi&fontSize=56&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20Java%20%7C%20AI%20Enthusiast&descSize=16&descAlignY=62&fontColor=ffffff" width="100%" alt="Haritha Kongi — Full-Stack Developer" />
 
-<a href="https://harithakongi.me/">
-<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" />
-</a>
-<a href="mailto:harithakongi@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-<a href="https://www.linkedin.com/in/haritha-kongi/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/HarithaKongi">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://harithakongi.me/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/haritha-kongi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:harithakongi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/><br/>
-
-<!-- UPDATED GITHUB STREAK COUNTER -->
-<img
-src="./profile/streak.svg"
-height="160"
-alt="Haritha Kongi GitHub Streak"
-/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=java,python,c,js,ts,react,nextjs,html,css,tailwind,supabase,firebase,mysql,postgres,git,github,vscode,vercel&theme=dark&perline=9" alt="Technical Skills" />
+<img src="https://skillicons.dev/icons?i=java,python,c,js,ts,react,nextjs,spring,html,css,tailwind,postgres,mysql,supabase,git,github,vercel&theme=dark&perline=9" alt="Technologies" />
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## About
 
-Hello! I'm **Haritha Kongi**, a final-year **B.Tech Computer Science and Engineering student at Rajeev Gandhi Memorial College of Engineering and Technology (RGMCET)**, graduating in 2027.
+I'm **Haritha Kongi**, a final-year B.Tech Computer Science and Engineering student at **Rajeev Gandhi Memorial College of Engineering and Technology (RGMCET)**, Andhra Pradesh.
 
-I'm passionate about building practical software solutions, developing modern web applications, and exploring Artificial Intelligence.
+I enjoy designing and building practical software products, from responsive user interfaces to backend APIs and data-driven applications. My interests include **full-stack engineering, Java development, and applied AI**. I focus on writing understandable code, learning sound engineering practices, and turning ideas into useful applications.
 
-Previously, I worked as a **Web Development Intern at Cognifyz IT Solutions**, where I gained practical exposure to web development and application building.
-
-I enjoy transforming ideas into real-world applications, learning emerging technologies, and continuously improving my problem-solving skills.
-
-- 🎓 Final-Year CSE Student | RGMCET
-- 💼 Former Web Development Intern @ Cognifyz IT Solutions
-- 💻 Full-Stack Development Enthusiast
-- 🤖 Interested in Artificial Intelligence and Generative AI
-- 🚀 Building and deploying real-world applications
+- 🎓 B.Tech Computer Science and Engineering — RGMCET
+- 💻 Interested in Software Engineering and Full-Stack Development
+- ☕ Working with Java, Spring Boot, JavaScript and TypeScript
+- 🤖 Exploring Generative AI, RAG and intelligent applications
+- 🧩 Strengthening Data Structures, Algorithms and core CS fundamentals
 - 📍 Andhra Pradesh, India
 
----
+## Featured Projects
 
-## 🚀 Featured Projects
+A selection of projects that demonstrate my work across full-stack development, AI and software engineering.
 
-| Project | Description | Technologies |
+| Project | What it does | Tech |
 |---|---|---|
-| [SpendWise](https://github.com/HarithaKongi/SpendWise) | Personal finance tracker with income, expense management and cash-flow insights. [Live Demo](https://spend-wise-sandy-beta.vercel.app/) | React, TypeScript, Spring Boot, PostgreSQL |
-| [LifeAdmin](https://github.com/HarithaKongi/LifeAdmin) | Personal document and deadline organizer with search, categories and backup. | React, TypeScript, Vite |
-| [Healthcare Assistant Chatbot](https://github.com/HarithaKongi/Healthcare-Assistant-Chatbot) | AI-powered chatbot for general health-information questions. | Python, Streamlit, Groq API |
-| [Faculty Selection Portal](https://github.com/HarithaKongi/FS-PORTAL-BY-HK) | Digital faculty-selection platform with student and admin workflows. [Live Demo](https://rgmcet-faculty-selection-portal.vercel.app/) | React, TypeScript, Supabase |
-| [AirAware](https://github.com/HarithaKongi/AirAware) | Air-quality dashboard with pollutant readings, maps and saved locations. | Next.js, TypeScript, Supabase |
-| [Holy Assumption Church](https://github.com/HarithaKongi/Holy-Assumption-Church-Rmd) | Website for Holy Assumption Church, Ramadurgam. | React, Vite, CSS |
-| [RETURN – The Living Rosary Path](https://github.com/HarithaKongi/return-living-rosary) | Digital devotional platform with prayer tracking and daily Bible verses. [Live Demo](https://return-living-rosary.vercel.app/) | React, Web Technologies |
-| [Explainable AI – Android Malware Detection](https://github.com/HarithaKongi/Explainable-AI-Android-Malware-Detection) | Research project exploring machine learning and explainable AI for Android malware detection. | Python, ML, XAI |
-| [Waste2Worth](https://github.com/HarithaKongi/Waste2Worth) | Sustainability-focused full-stack web application. [Live Demo](https://waste2worth-beta.vercel.app/) | Next.js, Prisma, PostgreSQL |
-| [DeployLens](https://github.com/HarithaKongi/DeployLens) | Application exploring deployment workflows and software delivery. [Live Demo](https://deploylens-iota.vercel.app/) | Next.js, TypeScript, Prisma |
-| [Java-LifePilot](https://github.com/HarithaKongi/Java-LifePilot) | Java-based productivity and personal-planning application. | Java |
+| [Faculty Selection Portal](https://github.com/HarithaKongi/FS-PORTAL-BY-HK) · [Live demo](https://facselect.vercel.app/) | Faculty and subject selection workflows for students and administrators. | React, TypeScript, Supabase |
+| [VivaProof AI](https://github.com/HarithaKongi/VivaProof-AI) · [Live demo](https://vivaproof-ai.onrender.com) | Document-grounded Q&A with semantic retrieval and inspectable evidence. | React, FastAPI, Qdrant, Gemini |
+| [DeployLens](https://github.com/HarithaKongi/DeployLens) · [Live demo](https://deploylens-iota.vercel.app) | Developer dashboard for GitHub repositories, workflow runs and deployment activity. | Next.js, TypeScript, Prisma, PostgreSQL |
+| [SpendWise](https://github.com/HarithaKongi/SpendWise) | Personal finance tracker with transaction management and monthly summaries. | React, TypeScript, Java, Spring Boot |
+| [AirAware](https://github.com/HarithaKongi/AirAware) · [Live demo](https://airaware-rho.vercel.app) | Air-quality dashboard with location search, maps and saved places. | Next.js, Supabase, Leaflet |
+| [MediRoute-Q](https://github.com/HarithaKongi/MediRoute-Q.) | Research/demo prototype comparing classical allocation with simulated QAOA optimization. | Python, Streamlit, Qiskit |
 
-**Explore all my projects:** [GitHub Repositories →](https://github.com/HarithaKongi?tab=repositories)
+**More projects:** [Browse all repositories](https://github.com/HarithaKongi?tab=repositories) · [Visit my portfolio](https://harithakongi.me/)
 
----
+## Technical Skills
 
-## 🛠️ Technical Skills
+| Area | Technologies |
+|---|---|
+| Languages | Java, Python, C, JavaScript, TypeScript, SQL |
+| Frontend | React, Next.js, HTML5, CSS3, Tailwind CSS |
+| Backend | Java, Spring Boot, FastAPI, REST APIs |
+| Databases | PostgreSQL, MySQL, Supabase, Prisma |
+| AI / Data | Generative AI, RAG, Gemini API, Qdrant, Machine Learning fundamentals |
+| Tools | Git, GitHub, VS Code, Vercel, Render |
+| Core CS | Data Structures and Algorithms, OOP, DBMS, Operating Systems |
 
-**Programming Languages**
+## Experience & Achievements
 
-Java · Python · C · JavaScript · TypeScript · SQL
+- **Web Development Intern — Cognifyz IT Solutions:** Practical exposure to web development and application building.
+- **Third Place — Mentorly Generative AI Hackathon (February 2026):** Recognition for a full-stack and LLM development project.
+- **AWS Certified Cloud Practitioner:** March 2025 – March 2028.
+- **NPTEL Internet of Things:** Elite certification, 63% (IIT Kharagpur, 2025).
+- **Adobe Foundations in Generative AI:** May 2026.
+- **AWS Academy Cloud Virtual Internship:** July – September 2024.
 
-**Frontend Development**
+## Currently Focusing On
 
-React.js · Next.js · HTML5 · CSS3 · Tailwind CSS
+- Improving Java, problem-solving and Data Structures & Algorithms.
+- Building reliable full-stack applications with clear API and database design.
+- Strengthening testing, security, deployment and documentation practices.
+- Exploring practical applications of Generative AI and retrieval-augmented generation.
 
-**Backend & Databases**
+## Let's Connect
 
-Java Spring Boot · Supabase · Firebase · PostgreSQL · MySQL · Prisma
-
-**AI & Emerging Technologies**
-
-Generative AI · Groq API · Machine Learning · Retrieval-Augmented Generation (RAG) · Explainable AI
-
-**Tools & Platforms**
-
-Git · GitHub · VS Code · Vercel · Cloudflare
-
-**Computer Science Fundamentals**
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-
----
-
-## 📚 Currently Learning & Growing
-
-- Developing scalable full-stack applications.
-- Strengthening Java and Data Structures & Algorithms.
-- Exploring Generative AI and AI-powered applications.
-- Learning machine learning and explainable AI.
-- Improving software architecture and database design.
-- Building better, more reliable real-world software.
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥉 **Third Place – GenAI Hackathon, Mentorly** (February 2026).
-- ☁️ **AWS Cloud Practitioner** – March 2025 to March 2028.
-- 📜 **NPTEL Internet of Things** – Elite Certification (63%).
-- 🎨 **Adobe Generative AI Certification** – May 2026.
-- ☁️ **AWS Academy Cloud Internship** – July to September 2024.
-
----
-
-## 💼 Career Interests
-
-I'm interested in opportunities involving:
-
-- Software Engineering
-- Full-Stack Development
-- Java Development
-- AI Engineering
-- Graduate Software Engineer roles
-
-I'm always open to learning, collaborating, and working on meaningful technology projects.
-
----
-
-## 🤝 Let's Connect
+I'm interested in software engineering, Java development and full-stack opportunities, and I'm happy to connect with developers and teams working on meaningful products.
 
 <div align="center">
 
-<a href="https://harithakongi.me/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+<a href="https://harithakongi.me/"><img src="https://img.shields.io/badge/Portfolio-harithakongi.me-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/haritha-kongi/"><img src="https://img.shields.io/badge/LinkedIn-Haritha%20Kongi-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+<a href="mailto:harithakongi@gmail.com"><img src="https://img.shields.io/badge/Email-harithakongi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<a href="https://www.linkedin.com/in/haritha-kongi/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=HarithaKongi&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile views" />
 
-<a href="mailto:harithakongi@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=HarithaKongi&label=Profile%20Views&color=38BDF8&style=flat-square" alt="Profile Views" />
-
-<br/><br/>
-
-### ✨ Building. Learning. Innovating.
-
-*Turning ideas into impactful digital experiences.*
-
-**Haritha Kongi | Software Engineer in the Making**
+**Build. Learn. Improve.**
 
 </div>
